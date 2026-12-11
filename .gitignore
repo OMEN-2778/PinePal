@@ -1,0 +1,11 @@
+/build/
+/.venv/
+/.cache/
+/data/
+__pycache__/
+.pytest_cache/
+*.pyc
+firmware/build/
+firmware/managed_components/
+firmware/sdkconfig
+firmware/sdkconfig.old
